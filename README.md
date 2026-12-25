@@ -2,6 +2,8 @@
 <h1 align="center">Portbar</h1>
 <p align="center"><b>Which project is on which port? Look up.</b></p>
 
+<p align="center"><img src="docs/demo.gif" width="860" alt="Animation: the panel lists four ports with their project names, and the forgotten one is stopped"></p>
+
 Portbar lists the ports your projects are listening on, with the name of the folder each one was started in. Open one in the browser, or stop it when you forgot it was running.
 
 It asks for no permissions.
@@ -56,9 +58,10 @@ brew uninstall portbar
 | File | What it does |
 |---|---|
 | `Sources/Ports.swift` | Finds the ports and their projects |
-| `Sources/main.swift` | The panel |
 | `Sources/MenuApp.swift` | The menu bar icon, shared by this family |
+| `Sources/Panel.swift` | The panel |
 | `build.sh` | Build and install |
+| `Tools/demo.sh` | Redraws the animation above, from the real panel and made-up data |
 
 ## More from this family
 
