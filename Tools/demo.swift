@@ -9,6 +9,7 @@ let ports = [port(3000, 1, "node", "web-shop"), port(4321, 2, "node", "blog"), p
              port(8000, 4, "python3", "old-experiment")]
 
 MainActor.assumeIsolated {
+    renderCard("Portbar", "See what runs on which port,\nand stop it.")
     render(size: size, seconds: 9.5, still: 3, to: CommandLine.arguments[1]) { t in
         let open = ramp(t, 1.5, 0.25) * (1 - ramp(t, 8.9, 0.25))
         model.ports = t < 5.9 || t > 9.2 ? ports : Array(ports.dropLast())

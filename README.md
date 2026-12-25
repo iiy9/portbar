@@ -65,11 +65,11 @@ brew uninstall portbar
 
 ## More from this family
 
-| App | What it does |
-|---|---|
-| [Tuckbar](https://github.com/iiy9/tuckbar) | Hides and groups menu bar icons. No permissions. |
-| [Clipbar](https://github.com/iiy9/clipbar) | Remembers the last texts you copied, in memory only. |
-| [Cambar](https://github.com/iiy9/cambar) | A quick look at your camera before a call. |
+<p align="center">
+  <a href="https://github.com/iiy9/tuckbar"><img src="https://raw.githubusercontent.com/iiy9/tuckbar/main/docs/card.png" width="32%" alt="Tuckbar: hide menu bar icons, or group them behind one"></a>
+  <a href="https://github.com/iiy9/clipbar"><img src="https://raw.githubusercontent.com/iiy9/clipbar/main/docs/card.png" width="32%" alt="Clipbar: find what you copied five copies ago"></a>
+  <a href="https://github.com/iiy9/cambar"><img src="https://raw.githubusercontent.com/iiy9/cambar/main/docs/card.png" width="32%" alt="Cambar: check yourself before the call"></a>
+</p>
 
 Too many icons now? Tuckbar puts them behind one.
 
