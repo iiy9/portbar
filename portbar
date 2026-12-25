@@ -1,0 +1,25 @@
+#!/bin/zsh
+# Puts Portbar.app in /Applications or removes it.
+set -e
+SOURCE=${PORTBAR_APP:-@APP@}
+DEST=/Applications/Portbar.app
+
+stop() {
+  pkill -x Portbar || return 0
+  while pgrep -x Portbar >/dev/null; do sleep 0.1; done
+}
+
+case "${1:-install}" in
+  install)
+    [[ -d "$SOURCE" ]] || { echo "Portbar.app not found at $SOURCE" >&2; exit 1; }
+    stop
+    rm -rf $DEST
+    cp -R "$SOURCE" $DEST
+    open $DEST
+    echo "Portbar is running. Look for its icon in the menu bar." ;;
+  uninstall)
+    stop
+    rm -rf $DEST
+    echo "Removed $DEST" ;;
+  *) echo "Usage: portbar [install|uninstall]" >&2; exit 1 ;;
+esac
